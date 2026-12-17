@@ -1,0 +1,16 @@
+{
+  "vmrun_exe": "C:\\Program Files (x86)\\VMware\\VMware Workstation\\vmrun.exe",
+  "vmx_path": "D:\\Lab\\Docs\\vm-image\\Win10-NoVM-Clean\\Win10-NoVM-Clean.vmx",
+  "tshark_exe": "C:\\Program Files\\Wireshark\\tshark.exe",
+  "vmnet_iface": "\\Device\\NPF_{REPLACE_WITH_YOUR_VMNET1_GUID}",
+  "kd_exe": "C:\\Program Files (x86)\\Windows Kits\\10\\Debuggers\\x64\\kd.exe",
+  "diec_exe": "D:\\Lab\\Tools\\DIE\\diec.exe",
+  "vol_exe": "D:\\Lab\\Tools\\venv\\Scripts\\vol.exe",
+  "memprocfs_dir": "D:\\Lab\\Tools\\MemProcFS",
+  "venv_python": "D:\\Lab\\Tools\\venv\\Scripts\\python.exe",
+  "workspace_dir": "D:\\Lab\\Workspace",
+  "host_bind_ip": "192.168.6.1",
+  "guest_ip": "192.168.6.128",
+  "guest_user": "Administrator",
+  "guest_pass": "CHANGE_ME"
+}

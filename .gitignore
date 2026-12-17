@@ -1,0 +1,31 @@
+# Local credentials & runtime config
+mcp/lab_config.json
+
+# VM disk images, memory snapshots, and proprietary host patches (distribute separately)
+vm-image/Win10-NoVM-Clean/
+vm-image/vmware17.5_patch/
+*.vmdk
+*.nvram
+*.vmem
+*.vmsn
+*.vmss
+*.scoreboard
+*.lck/
+
+# Compiled binaries, ROMs, keys, captures, dumps
+*.exe
+*.dll
+*.sys
+*.obj
+*.ROM
+*.key
+*.crt
+*.pem
+*.pcap
+*.pcapng
+*.dmp
+*.log
+
+# Python cache
+**/__pycache__/
+*.pyc
